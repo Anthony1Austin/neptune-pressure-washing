@@ -79,7 +79,7 @@ export default function PricingPage() {
                 </div>
 
                 <div className="bg-gray-50 p-6 rounded-lg border-l-4 border-neptune-gold">
-                  <h3 className="font-bold text-xl text-neptune-dark-blue mb-2">Gutter Cleaning</h3>
+                  <h3 className="font-bold text-xl text-neptune-dark-blue mb-2">Roof Washing</h3>
                   <p className="text-gray-700 mb-4">Call or text for a quote.</p>
                   <a
                     href="#quote"
@@ -90,7 +90,7 @@ export default function PricingPage() {
                 </div>
 
                 <div className="bg-gray-50 p-6 rounded-lg border-l-4 border-neptune-gold">
-                  <h3 className="font-bold text-xl text-neptune-dark-blue mb-2">Roof Washing</h3>
+                  <h3 className="font-bold text-xl text-neptune-dark-blue mb-2">Gutter Cleaning</h3>
                   <p className="text-gray-700 mb-4">Call or text for a quote.</p>
                   <a
                     href="#quote"

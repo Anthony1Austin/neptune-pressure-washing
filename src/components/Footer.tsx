@@ -6,11 +6,11 @@ export default function Footer() {
 
   const services = [
     { name: 'House Washing', href: '/services/house-wash' },
-    { name: 'Gutter Cleaning', href: '/services/gutter-cleaning' },
     { name: 'Roof Washing', href: '/services/roof-washing' },
     { name: 'Deck Cleaning', href: '/services/fences-decks' },
     { name: 'Driveway Cleaning', href: '/services/concrete-cleaning' },
     { name: 'Patio Cleaning', href: '/services/patio-deck-cleaning' },
+    { name: 'Gutter Cleaning', href: '/services/gutter-cleaning' },
   ]
 
   const areas = [

@@ -50,12 +50,6 @@ const services = [
     icon: '🏠',
   },
   {
-    title: 'Gutter Cleaning',
-    description: 'Keep your gutters clean and functional year-round to prevent water damage and maintain your home.',
-    href: '/services/gutter-cleaning',
-    icon: '🌊',
-  },
-  {
     title: 'Roof Washing',
     description: 'Professional roof cleaning to remove algae, moss, and debris, extending your roof\'s lifespan.',
     href: '/services/roof-washing',
@@ -78,6 +72,12 @@ const services = [
     description: 'Revitalize your outdoor living spaces with expert patio and deck cleaning.',
     href: '/services/patio-deck-cleaning',
     icon: '🌳',
+  },
+  {
+    title: 'Gutter Cleaning',
+    description: 'Keep your gutters clean and functional year-round to prevent water damage and maintain your home.',
+    href: '/services/gutter-cleaning',
+    icon: '🌊',
   },
 ]
 

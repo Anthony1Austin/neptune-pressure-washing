@@ -129,7 +129,6 @@ export default function BookingForm() {
           >
             <option value="">Select a service...</option>
             <option value="house-wash">House Wash</option>
-            <option value="gutter-cleaning">Gutter Cleaning</option>
             <option value="roof-washing">Roof Washing</option>
             <option value="deck-cleaning">Deck Cleaning</option>
             <option value="driveway-cleaning">Driveway Cleaning</option>
@@ -140,6 +139,7 @@ export default function BookingForm() {
             <option value="soft-washing">Soft Washing</option>
             <option value="power-washing">Power Washing</option>
             <option value="sidewalk-cleaning">Sidewalk Cleaning</option>
+            <option value="gutter-cleaning">Gutter Cleaning</option>
             <option value="other">Other</option>
           </select>
           {errors.service && <p className="mt-1 text-sm text-red-600">{errors.service.message}</p>}
