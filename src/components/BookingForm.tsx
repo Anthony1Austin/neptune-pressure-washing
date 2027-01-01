@@ -48,8 +48,25 @@ export default function BookingForm() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
       })
-      
-      if (response.ok) {
+
+      let parsed: unknown
+      try {
+        parsed = await response.json()
+      } catch {
+        setSubmitStatus('error')
+        turnstileRef.current?.reset()
+        setTurnstileToken(null)
+        return
+      }
+
+      const succeeded =
+        response.ok &&
+        parsed !== null &&
+        typeof parsed === 'object' &&
+        'success' in parsed &&
+        (parsed as { success?: unknown }).success === true
+
+      if (succeeded) {
         setSubmitStatus('success')
         reset()
         setTurnstileToken(null)
@@ -254,9 +271,9 @@ export default function BookingForm() {
           animate={{ opacity: 1, y: 0 }}
           className="bg-red-50 border-2 border-red-200 text-red-800 px-6 py-4 rounded-lg"
         >
-          <p className="font-semibold">Something went wrong.</p>
-          <p className="text-sm mt-1">
-            Please call or text us at <a href="tel:330-412-9330" className="underline font-bold">330-412-9330</a> or try again.
+          <p className="font-semibold">
+            Sorry, your request didn&apos;t go through. Please call us at{' '}
+            <a href="tel:330-412-9330" className="underline font-bold">330-412-9330</a>.
           </p>
         </motion.div>
       )}

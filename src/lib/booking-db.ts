@@ -43,7 +43,8 @@ export async function insertBookingLead(data: BookingFormData): Promise<boolean>
     `
     return true
   } catch (e) {
-    console.error('insertBookingLead:', e)
+    const name = e instanceof Error ? e.name : 'unknown_error'
+    console.error('insertBookingLead failed:', { name })
     return false
   }
 }
