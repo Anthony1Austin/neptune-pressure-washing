@@ -4,17 +4,20 @@ import BookingForm from '@/components/BookingForm'
 import { getKeywordsForService } from '@/lib/keywords'
 import { generateServiceSchema } from '@/lib/schema'
 import { serviceAreas } from '@/lib/keywords'
+import { DEFAULT_OPEN_GRAPH, SITE_URL } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Brick Cleaning Services | Stone Cleaning',
   description: 'Professional brick and stone cleaning services in Massillon, Ohio. Restore your brick surfaces. Free estimates!',
   keywords: getKeywordsForService('brick-cleaning').join(', '),
+  alternates: { canonical: '/services/brick-cleaning' },
+  openGraph: { ...DEFAULT_OPEN_GRAPH, url: '/services/brick-cleaning' },
 }
 
 const serviceSchema = generateServiceSchema({
   name: 'Brick Cleaning Service',
   description: 'Professional brick and stone cleaning services in Massillon, Ohio.',
-  provider: { name: 'Neptune Pressure Washing', url: 'https://www.neptunewashpros.com' },
+  provider: { name: 'Neptune Pressure Washing', url: SITE_URL },
   areaServed: serviceAreas,
   serviceType: 'Brick Cleaning',
 })

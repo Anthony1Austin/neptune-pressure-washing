@@ -4,17 +4,20 @@ import BookingForm from '@/components/BookingForm'
 import { getKeywordsForService } from '@/lib/keywords'
 import { generateServiceSchema } from '@/lib/schema'
 import { serviceAreas } from '@/lib/keywords'
+import { DEFAULT_OPEN_GRAPH, SITE_URL } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Power Washing Services | High-Intensity Cleaning',
   description: 'Professional power washing services in Massillon, Ohio. High-intensity cleaning for tough jobs. Free estimates!',
   keywords: getKeywordsForService('power-washing').join(', '),
+  alternates: { canonical: '/services/power-washing' },
+  openGraph: { ...DEFAULT_OPEN_GRAPH, url: '/services/power-washing' },
 }
 
 const serviceSchema = generateServiceSchema({
   name: 'Power Washing Service',
   description: 'Professional power washing services in Massillon, Ohio. High-intensity cleaning for durable surfaces.',
-  provider: { name: 'Neptune Pressure Washing', url: 'https://www.neptunewashpros.com' },
+  provider: { name: 'Neptune Pressure Washing', url: SITE_URL },
   areaServed: serviceAreas,
   serviceType: 'Power Washing',
 })

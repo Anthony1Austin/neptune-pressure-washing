@@ -4,11 +4,14 @@ import BookingForm from '@/components/BookingForm'
 import { getKeywordsForService } from '@/lib/keywords'
 import { generateServiceSchema } from '@/lib/schema'
 import { serviceAreas } from '@/lib/keywords'
+import { DEFAULT_OPEN_GRAPH, SITE_URL } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Fence & Deck Cleaning Services | Deck Restoration',
   description: 'Professional fence and deck cleaning services in Massillon, Ohio. Restore and protect your outdoor wood surfaces. Free estimates!',
   keywords: getKeywordsForService('fences-decks').join(', '),
+  alternates: { canonical: '/services/fences-decks' },
+  openGraph: { ...DEFAULT_OPEN_GRAPH, url: '/services/fences-decks' },
 }
 
 const serviceSchema = generateServiceSchema({
@@ -16,7 +19,7 @@ const serviceSchema = generateServiceSchema({
   description: 'Professional fence and deck cleaning and restoration services in Massillon, Ohio.',
   provider: {
     name: 'Neptune Pressure Washing',
-    url: 'https://www.neptunewashpros.com',
+    url: SITE_URL,
   },
   areaServed: serviceAreas,
   serviceType: 'Fence & Deck Cleaning',

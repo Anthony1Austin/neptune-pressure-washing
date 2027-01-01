@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import CTASection from '@/components/CTASection'
 import { GOOGLE_REVIEWS_URL } from '@/lib/google-reviews-url'
 import { sortedManualReviews, renderStars } from '@/lib/reviews'
+import { DEFAULT_OPEN_GRAPH } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Customer Reviews & Testimonials | Neptune Pressure Washing',
@@ -9,6 +10,8 @@ export const metadata: Metadata = {
     'Reviews from homeowners and commercial clients for Neptune Pressure Washing in Massillon, Ohio — residential and large-scale exterior cleaning projects.',
   keywords:
     'neptune pressure washing reviews, commercial pressure washing reviews, pressure washing testimonials massillon ohio, customer reviews',
+  alternates: { canonical: '/reviews' },
+  openGraph: { ...DEFAULT_OPEN_GRAPH, url: '/reviews' },
 }
 
 export default function ReviewsPage() {

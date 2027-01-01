@@ -173,7 +173,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="text-neptune-gold hover:underline"
             >
-              WebOps Developement LLC
+              WebOps Development LLC
             </a>
           </p>
         </div>

@@ -6,6 +6,7 @@ import Footer from '@/components/Footer'
 import { Providers } from '@/components/Providers'
 import { GoogleAnalytics } from '@/components/GoogleAnalytics'
 import { generateOrganizationSchema } from '@/lib/schema'
+import { DEFAULT_OPEN_GRAPH, SITE_URL } from '@/lib/site-url'
 
 const merriweather = Merriweather({
   subsets: ['latin'],
@@ -35,18 +36,8 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://www.neptunewashpros.com'),
-  alternates: {
-    canonical: '/',
-  },
-  openGraph: {
-    type: 'website',
-    locale: 'en_US',
-    url: 'https://www.neptunewashpros.com',
-    title: 'Neptune Pressure Washing - Professional Exterior Cleaning in Massillon, OH',
-    description: 'Professional pressure washing services in Massillon, Ohio. Licensed, insured, and 100% satisfaction guaranteed.',
-    siteName: 'Neptune Pressure Washing',
-  },
+  metadataBase: new URL(SITE_URL),
+  openGraph: DEFAULT_OPEN_GRAPH,
   twitter: {
     card: 'summary_large_image',
     title: 'Neptune Pressure Washing - Professional Exterior Cleaning',

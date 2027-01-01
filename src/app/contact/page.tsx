@@ -1,6 +1,7 @@
 import { Metadata } from 'next'
 import BookingForm from '@/components/BookingForm'
 import CTASection from '@/components/CTASection'
+import { DEFAULT_OPEN_GRAPH } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Contact Neptune Pressure Washing | Massillon, OH | Free Estimates',
@@ -8,6 +9,8 @@ export const metadata: Metadata = {
     'Contact Neptune Pressure Washing for residential or commercial pressure washing in Massillon, Ohio. Call or text 330-412-9330 or request a free quote online.',
   keywords:
     'contact neptune pressure washing, commercial pressure washing estimate, pressure washing massillon ohio phone number, free pressure washing estimate',
+  alternates: { canonical: '/contact' },
+  openGraph: { ...DEFAULT_OPEN_GRAPH, url: '/contact' },
 }
 
 export default function ContactPage() {

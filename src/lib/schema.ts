@@ -1,6 +1,7 @@
 // Schema markup generator for SEO
 
 import { LOGO_ABSOLUTE_URL } from '@/lib/site-assets'
+import { SITE_URL } from '@/lib/site-url'
 
 export interface LocalBusinessSchema {
   name: string
@@ -111,7 +112,7 @@ export function generateOrganizationSchema() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'Neptune Pressure Washing',
-    url: 'https://www.neptunewashpros.com',
+    url: SITE_URL,
     logo: LOGO_ABSOLUTE_URL,
     contactPoint: {
       '@type': 'ContactPoint',

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.neptunewashpros.com/sitemap.xml
+Sitemap: https://neptunepressurewashing.com/sitemap.xml

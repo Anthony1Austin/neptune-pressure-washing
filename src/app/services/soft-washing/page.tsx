@@ -4,17 +4,20 @@ import BookingForm from '@/components/BookingForm'
 import { getKeywordsForService } from '@/lib/keywords'
 import { generateServiceSchema } from '@/lib/schema'
 import { serviceAreas } from '@/lib/keywords'
+import { DEFAULT_OPEN_GRAPH, SITE_URL } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Soft Washing Services | Gentle Pressure Washing',
   description: 'Professional soft washing services in Massillon, Ohio. Gentle, effective cleaning for delicate surfaces. Free estimates!',
   keywords: getKeywordsForService('soft-washing').join(', '),
+  alternates: { canonical: '/services/soft-washing' },
+  openGraph: { ...DEFAULT_OPEN_GRAPH, url: '/services/soft-washing' },
 }
 
 const serviceSchema = generateServiceSchema({
   name: 'Soft Washing Service',
   description: 'Professional soft washing services in Massillon, Ohio. Gentle, effective cleaning for delicate surfaces.',
-  provider: { name: 'Neptune Pressure Washing', url: 'https://www.neptunewashpros.com' },
+  provider: { name: 'Neptune Pressure Washing', url: SITE_URL },
   areaServed: serviceAreas,
   serviceType: 'Soft Washing',
 })

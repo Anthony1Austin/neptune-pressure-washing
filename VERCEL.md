@@ -21,7 +21,7 @@ These power NextAuth and the credentials login at `/admin/login`.
 | Variable | Production | Notes |
 |----------|------------|--------|
 | `NEXTAUTH_SECRET` | Random string, 32+ chars | Generate: `openssl rand -base64 32` |
-| `NEXTAUTH_URL` | Your live URL | Example: `https://www.neptunewashpros.com` — **no trailing slash**. Must match the URL visitors use (`www` vs non-`www`). |
+| `NEXTAUTH_URL` | Your live URL | Example: `https://neptunepressurewashing.com` — **no trailing slash**. Must match the URL visitors use (`www` vs non-`www`). |
 | `ADMIN_USER` | Your admin username | Same username you type on `/admin/login` (case-sensitive, trimmed). |
 | `ADMIN_PASSWORD` | Strong password | Same password you type on the login form. |
 

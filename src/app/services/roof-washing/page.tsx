@@ -4,14 +4,17 @@ import BookingForm from '@/components/BookingForm'
 import { getKeywordsForService, primaryKeywords } from '@/lib/keywords'
 import { generateServiceSchema } from '@/lib/schema'
 import { serviceAreas } from '@/lib/keywords'
+import { SITE_URL } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Professional Roof Washing Services | Soft Wash Roof Cleaning',
   description: 'Expert roof washing and cleaning services in Massillon, Ohio. Remove algae, moss, and debris to extend your roof\'s lifespan. Soft wash technology. Licensed & insured.',
   keywords: getKeywordsForService('roof-washing').join(', ') + ', ' + primaryKeywords.roof,
+  alternates: { canonical: '/services/roof-washing' },
   openGraph: {
     title: 'Professional Roof Washing Services',
     description: 'Expert roof cleaning to protect and extend your roof\'s life. Free estimates!',
+    url: '/services/roof-washing',
   },
 }
 
@@ -20,7 +23,7 @@ const serviceSchema = generateServiceSchema({
   description: 'Professional roof washing and cleaning services in Massillon, Ohio. Remove algae, moss, and debris using safe soft wash technology.',
   provider: {
     name: 'Neptune Pressure Washing',
-    url: 'https://www.neptunewashpros.com',
+    url: SITE_URL,
   },
   areaServed: serviceAreas,
   serviceType: 'Roof Washing',

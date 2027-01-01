@@ -9,6 +9,7 @@ import ServiceCard from '@/components/ServiceCard'
 import { generateLocalBusinessSchema } from '@/lib/schema'
 import { beforeAfterGalleryItems } from '@/lib/before-after-items'
 import { featuredResults } from '@/lib/featured-results'
+import { SITE_URL } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Professional Pressure Washing Services in Massillon, OH',
@@ -16,11 +17,12 @@ export const metadata: Metadata = {
     'Neptune Pressure Washing offers residential and commercial exterior cleaning in Massillon, Ohio: house washing, roof cleaning, concrete, storefronts, campuses, and more. Licensed, insured, 100% satisfaction guaranteed. Free estimates!',
   keywords:
     'pressure washing massillon ohio, commercial pressure washing massillon ohio, house washing massillon, deck cleaning massillon, gutter cleaning massillon, roof washing massillon, storefront cleaning, building exterior cleaning, professional pressure washing',
+  alternates: { canonical: '/' },
   openGraph: {
     title: 'Neptune Pressure Washing - Professional Exterior Cleaning in Massillon, OH',
     description:
       'Residential and commercial pressure washing in Massillon, Ohio. Licensed, insured, and 100% satisfaction guaranteed.',
-    url: 'https://www.neptunewashpros.com',
+    url: '/',
   },
 }
 
@@ -28,7 +30,7 @@ const localBusinessSchema = generateLocalBusinessSchema({
   name: 'Neptune Pressure Washing',
   description:
     'Residential and commercial pressure washing and exterior cleaning in Massillon, Ohio and surrounding areas.',
-  url: 'https://www.neptunewashpros.com',
+  url: SITE_URL,
   telephone: '+1-330-412-9330',
   email: 'neptunewashpros@gmail.com',
   address: {

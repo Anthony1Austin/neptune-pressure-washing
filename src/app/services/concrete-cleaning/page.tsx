@@ -4,14 +4,17 @@ import BookingForm from '@/components/BookingForm'
 import { getKeywordsForService, primaryKeywords } from '@/lib/keywords'
 import { generateServiceSchema } from '@/lib/schema'
 import { serviceAreas } from '@/lib/keywords'
+import { SITE_URL } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Professional Concrete Cleaning Services | Driveway Pressure Washing',
   description: 'Expert concrete and driveway cleaning services in Massillon, Ohio. Remove oil stains, dirt, and grime. Restore your concrete surfaces. Free estimates!',
   keywords: getKeywordsForService('concrete-cleaning').join(', ') + ', ' + primaryKeywords.concrete + ', ' + primaryKeywords.driveway,
+  alternates: { canonical: '/services/concrete-cleaning' },
   openGraph: {
     title: 'Professional Concrete Cleaning Services',
     description: 'Expert driveway and concrete cleaning to restore your surfaces. Free estimates!',
+    url: '/services/concrete-cleaning',
   },
 }
 
@@ -20,7 +23,7 @@ const serviceSchema = generateServiceSchema({
   description: 'Professional concrete and driveway cleaning services in Massillon, Ohio. Remove stains, dirt, and restore your concrete surfaces.',
   provider: {
     name: 'Neptune Pressure Washing',
-    url: 'https://www.neptunewashpros.com',
+    url: SITE_URL,
   },
   areaServed: serviceAreas,
   serviceType: 'Concrete Cleaning',

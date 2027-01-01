@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import ServiceCard from '@/components/ServiceCard'
 import CTASection from '@/components/CTASection'
+import { DEFAULT_OPEN_GRAPH } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'All Pressure Washing Services',
@@ -9,6 +10,8 @@ export const metadata: Metadata = {
     'Residential and commercial pressure washing in Massillon, Ohio: house washing, roof cleaning, concrete, storefronts, campuses, and more from Neptune Pressure Washing.',
   keywords:
     'pressure washing services massillon ohio, commercial pressure washing, house washing, roof cleaning, deck cleaning, gutter cleaning, concrete cleaning, building exterior cleaning, patio cleaning',
+  alternates: { canonical: '/services' },
+  openGraph: { ...DEFAULT_OPEN_GRAPH, url: '/services' },
 }
 
 const allServices = [

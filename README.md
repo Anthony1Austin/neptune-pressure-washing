@@ -170,7 +170,7 @@ The booking form is set up with an API route at `/api/booking`. To enable email 
   - `generate_lead` — successful booking form submit  
   Mark these as conversions in GA4 if you want.
 - **Admin dashboard**: Visit `/admin` (sign in at `/admin/login`).
-  - **Required env vars:** `NEXTAUTH_SECRET`, `NEXTAUTH_URL` (production URL, e.g. `https://www.neptunewashpros.com`), `ADMIN_USER`, `ADMIN_PASSWORD`.
+  - **Required env vars:** `NEXTAUTH_SECRET`, `NEXTAUTH_URL` (production URL, e.g. `https://neptunepressurewashing.com`), `ADMIN_USER`, `ADMIN_PASSWORD`.
   - Shows counts for reviews, gallery entries, booking leads (if DB configured), and a placeholder for future chat leads.
 - **Booking leads in the database (optional)**: Add Neon Postgres from the Vercel Storage / Marketplace, set `DATABASE_URL`, then run `scripts/booking-leads.sql` in the Neon SQL editor. Successful bookings are still emailed via Resend; rows are inserted when the DB is available.
 

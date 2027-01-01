@@ -1,11 +1,14 @@
 import { Metadata } from 'next'
 import CTASection from '@/components/CTASection'
 import TrustBadges from '@/components/TrustBadges'
+import { DEFAULT_OPEN_GRAPH } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'About Neptune Pressure Washing | Massillon, OH',
   description: 'Learn about Neptune Pressure Washing, a locally owned and operated pressure washing company serving Massillon, Ohio and surrounding areas. Licensed, insured, and committed to excellence.',
   keywords: 'about neptune pressure washing, pressure washing company massillon ohio, local pressure washing business',
+  alternates: { canonical: '/about' },
+  openGraph: { ...DEFAULT_OPEN_GRAPH, url: '/about' },
 }
 
 export default function AboutPage() {

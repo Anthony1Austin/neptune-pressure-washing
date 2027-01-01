@@ -1,11 +1,14 @@
 import { Metadata } from 'next'
 import CTASection from '@/components/CTASection'
 import BookingForm from '@/components/BookingForm'
+import { DEFAULT_OPEN_GRAPH } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Pressure Washing Pricing Guide | Massillon, OH | Free Estimates',
   description: 'Transparent pricing guide for pressure washing services in Massillon, Ohio. Get free estimates for house washing, deck cleaning, roof washing, and more.',
   keywords: 'pressure washing prices massillon ohio, pressure washing cost, house washing prices, deck cleaning cost',
+  alternates: { canonical: '/pricing' },
+  openGraph: { ...DEFAULT_OPEN_GRAPH, url: '/pricing' },
 }
 
 export default function PricingPage() {

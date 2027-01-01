@@ -4,14 +4,17 @@ import BookingForm from '@/components/BookingForm'
 import { getKeywordsForService, primaryKeywords } from '@/lib/keywords'
 import { generateServiceSchema } from '@/lib/schema'
 import { serviceAreas } from '@/lib/keywords'
+import { SITE_URL } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Professional Gutter Cleaning Services | Free Estimates',
   description: 'Expert gutter cleaning services in Massillon, Ohio. Keep your gutters clean and functional year-round. Prevent water damage and maintain your home. Licensed & insured.',
   keywords: getKeywordsForService('gutter-cleaning').join(', ') + ', ' + primaryKeywords.gutter,
+  alternates: { canonical: '/services/gutter-cleaning' },
   openGraph: {
     title: 'Professional Gutter Cleaning Services',
     description: 'Expert gutter cleaning to protect your home from water damage. Free estimates!',
+    url: '/services/gutter-cleaning',
   },
 }
 
@@ -20,7 +23,7 @@ const serviceSchema = generateServiceSchema({
   description: 'Professional gutter cleaning services in Massillon, Ohio. Keep your gutters clean and functional to prevent water damage and maintain your home.',
   provider: {
     name: 'Neptune Pressure Washing',
-    url: 'https://www.neptunewashpros.com',
+    url: SITE_URL,
   },
   areaServed: serviceAreas,
   serviceType: 'Gutter Cleaning',

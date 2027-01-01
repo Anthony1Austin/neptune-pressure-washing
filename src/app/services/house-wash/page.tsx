@@ -6,14 +6,17 @@ import BookingForm from '@/components/BookingForm'
 import { getKeywordsForService, primaryKeywords } from '@/lib/keywords'
 import { generateServiceSchema } from '@/lib/schema'
 import { serviceAreas } from '@/lib/keywords'
+import { SITE_URL } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Professional House Washing Services | Free Estimates',
   description: 'Expert house washing services in Massillon, Ohio. Remove dirt, grime, mold, and mildew from your home\'s exterior. Eco-friendly cleaning solutions. Licensed & insured. 100% satisfaction guaranteed.',
   keywords: getKeywordsForService('house-wash').join(', ') + ', ' + primaryKeywords.house,
+  alternates: { canonical: '/services/house-wash' },
   openGraph: {
     title: 'Professional House Washing Services',
     description: 'Expert house washing services to restore your home\'s curb appeal. Free estimates!',
+    url: '/services/house-wash',
   },
 }
 
@@ -22,7 +25,7 @@ const serviceSchema = generateServiceSchema({
   description: 'Professional exterior house washing services in Massillon, Ohio and surrounding areas. Remove dirt, grime, mold, and mildew to restore your home\'s appearance.',
   provider: {
     name: 'Neptune Pressure Washing',
-    url: 'https://www.neptunewashpros.com',
+    url: SITE_URL,
   },
   areaServed: serviceAreas,
   serviceType: 'House Washing',

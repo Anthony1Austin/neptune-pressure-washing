@@ -4,17 +4,20 @@ import BookingForm from '@/components/BookingForm'
 import { getKeywordsForService } from '@/lib/keywords'
 import { generateServiceSchema } from '@/lib/schema'
 import { serviceAreas } from '@/lib/keywords'
+import { DEFAULT_OPEN_GRAPH, SITE_URL } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Sidewalk Cleaning Services',
   description: 'Professional sidewalk cleaning services in Massillon, Ohio. Improve safety and appearance. Free estimates!',
   keywords: getKeywordsForService('sidewalk-cleaning').join(', '),
+  alternates: { canonical: '/services/sidewalk-cleaning' },
+  openGraph: { ...DEFAULT_OPEN_GRAPH, url: '/services/sidewalk-cleaning' },
 }
 
 const serviceSchema = generateServiceSchema({
   name: 'Sidewalk Cleaning Service',
   description: 'Professional sidewalk cleaning services in Massillon, Ohio.',
-  provider: { name: 'Neptune Pressure Washing', url: 'https://www.neptunewashpros.com' },
+  provider: { name: 'Neptune Pressure Washing', url: SITE_URL },
   areaServed: serviceAreas,
   serviceType: 'Sidewalk Cleaning',
 })

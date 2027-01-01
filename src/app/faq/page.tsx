@@ -1,11 +1,14 @@
 import { Metadata } from 'next'
 import CTASection from '@/components/CTASection'
 import { generateFAQSchema } from '@/lib/schema'
+import { DEFAULT_OPEN_GRAPH } from '@/lib/site-url'
 
 export const metadata: Metadata = {
   title: 'Frequently Asked Questions | Pressure Washing FAQ | Massillon, OH',
   description: 'Common questions about pressure washing services in Massillon, Ohio. Learn about our services, pricing, process, and more.',
   keywords: 'pressure washing faq, house washing questions, pressure washing cost, how often to pressure wash',
+  alternates: { canonical: '/faq' },
+  openGraph: { ...DEFAULT_OPEN_GRAPH, url: '/faq' },
 }
 
 const faqs = [
